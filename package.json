@@ -1,6 +1,6 @@
 {
   "name": "react-native-meon-esign",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "React Native SDK for Meon E-Sign integration",
   "main": "index.js",
   "scripts": {
@@ -28,10 +28,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/react-native-meon-esign.git"
+    "url": "https://github.com/Dhananjay/react-native-meon-esign.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/react-native-meon-esign/issues"
+    "url": "https://github.com/Dhananjay/react-native-meon-esign/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/react-native-meon-esign#readme"
+  "homepage": "https://github.com/Dhananjay/react-native-meon-esign#readme"
 }

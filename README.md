@@ -19,27 +19,13 @@ A React Native SDK for seamless integration of Meon E-Sign services in your mobi
 ## 📦 Installation
 
 ```bash
-npm install react-native-meon-esign
+npm install react-native-meon-esign react-native-webview
 ```
 
 or with Yarn:
 
 ```bash
 yarn add react-native-meon-esign
-```
-
-### Peer Dependencies
-
-Install required peer dependency:
-
-```bash
-npm install react-native-webview
-```
-
-or
-
-```bash
-yarn add react-native-webview
 ```
 
 ### iOS Additional Setup
@@ -62,8 +48,8 @@ const App = () => {
     <View style={{ flex: 1 }}>
       <MeonEsign
         // Authentication
-        username="demo3mvP"
-        password="democapital"
+        username="USERNAME"
+        password="PASSWORD"
         
         // User Details
         name="Mukul Pratap Singh"
@@ -117,13 +103,13 @@ const EsignScreen = () => {
     return (
       <MeonEsign
         // Authentication Credentials
-        username="demo3mvP"
-        password="democapital"
+        username="USERNAME"
+        password="PASSWORD"
         
         // User Information
         name="Mukul Pratap Singh"
         email="nitin.kumar@meon.co.in"
-        mobile="8888888878"
+        mobile="9998889997"
         
         // Document Details
         documentName="test.pdf"
@@ -502,7 +488,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For issues, questions, or feature requests:
 - 🐛 [GitHub Issues](https://github.com/YOUR_USERNAME/react-native-meon-esign/issues)
-- 📧 Email: support@example.com
+- 📧 Email: support@meon.co.in
 - 📖 [Documentation](https://github.com/YOUR_USERNAME/react-native-meon-esign)
 
 ## 🎉 Acknowledgments
