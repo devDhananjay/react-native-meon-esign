@@ -1,0 +1,37 @@
+{
+  "name": "react-native-meon-esign",
+  "version": "1.0.0",
+  "description": "React Native SDK for Meon E-Sign integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "meon",
+    "esign",
+    "e-sign",
+    "digital-signature",
+    "aadhaar",
+    "ekyc"
+  ],
+  "author": "Dhananjay",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.60.0",
+    "react-native-webview": ">=11.0.0"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/react-native-meon-esign.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/react-native-meon-esign/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/react-native-meon-esign#readme"
+}
